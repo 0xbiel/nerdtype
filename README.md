@@ -135,3 +135,7 @@ The PTY test drives the real binary in a pseudo-terminal: completes a words-mode
 test with a typo + backspace, checks the results screen, restarts with Tab,
 auto-finishes a 2s time test, verifies clean exit/terminal restore, and resizes
 the terminal mid-test.
+
+## License
+
+MIT — see [LICENSE](LICENSE).

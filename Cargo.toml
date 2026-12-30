@@ -5,6 +5,7 @@ edition = "2024"
 description = "A monkeytype-style typing speed test for your terminal"
 repository = "https://github.com/0xbiel/nerdtype"
 readme = "README.md"
+license = "MIT"
 keywords = ["typing", "terminal", "tui", "monkeytype"]
 categories = ["command-line-utilities"]
 
