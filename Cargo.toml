@@ -1,0 +1,12 @@
+[package]
+name = "nerdtype"
+version = "0.1.0"
+edition = "2024"
+description = "A monkeytype-style typing speed test for your terminal"
+repository = "https://github.com/0xbiel/nerdtype"
+readme = "README.md"
+keywords = ["typing", "terminal", "tui", "monkeytype"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+crossterm = "0.29.0"

@@ -1,0 +1,35 @@
+# nerdtype theme
+#
+# Copy this file to ~/.config/nerdtype/theme.conf to load it automatically,
+# or pass it with:  nerdtype --theme /path/to/theme.conf
+#
+# Colors are hex: #rrggbb (or #rgb). Missing keys fall back to the cobalt
+# defaults. `caret_bg` defaults to `main` when not set.
+
+name = cobalt
+
+# Solid background color.
+bg = #0a0b0e
+
+# Brightest color of the dithered top-left glow. The 6 dither levels are
+# interpolated from `bg` to `glow`.
+glow = #3064e8
+
+# Turn the animated dither background on/off.
+dither = true
+
+# Typing text colors.
+text = #9eaac6       # untyped characters
+correct = #eef3fc    # correctly typed characters
+error = #ff5c6a      # wrong characters
+extra = #c64256      # overtyped extra characters
+
+# UI colors.
+dim = #7a88a4        # muted labels / hints
+label = #ced7e8      # brighter labels / buttons
+main = #ffcc66       # accent: numbers, big stats, chart line, keys
+caret_bg = #ffcc66   # caret highlight background
+caret_fg = #0a0e18   # text drawn on the caret background
+button_bg = #1c202a  # results button background
+active_bg = #3c3014  # background of active config items
+grid = #384052       # chart grid / axis color
